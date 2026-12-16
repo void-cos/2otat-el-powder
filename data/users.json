@@ -1,0 +1,22 @@
+{
+  "medo": {
+    "display_name": "Medo",
+    "password_hash": "scrypt:32768:8:1$ez4LrNSFJxMgHger$a957a15552229564572a1209e0aedc3258128fecbbd8881e6a23b8acc3c2149e8266331d4250bd2e98ddef90e3570aa6c35ad7e98fdad20e698aacb789e1597f"
+  },
+  "lumi": {
+    "display_name": "Lumi",
+    "password_hash": "scrypt:32768:8:1$FUmZUt5uQ9fpJ5pg$02fbcb38c18c8f4f51dc6e89ce1dab41df27e0cdcd9142e3687036d7f88c16dff73268ab2e9ce7461e07c15bbe067cc8918a4f31d364d6ef58829ffb71fd0479"
+  },
+  "zeyad": {
+    "display_name": "Zeyad",
+    "password_hash": "scrypt:32768:8:1$8q0ZVhdvdEyA0QRD$2eebc4fc7e8074f5c2c1a2d1bf9b99d71cee99ac3d5fefc18bcece8d202045cb3f5330e9c6815ce67e6f3268e1c9bcea35f43bf3a989c83eb9952d367093c436"
+  },
+  "salma": {
+    "display_name": "Salma",
+    "password_hash": "scrypt:32768:8:1$X5DDIcM3BWaVaKjR$d173777e65fe8fe4354d0d65a3064e318599e5b6648a879aa91bdc2fe4e2c8c94ce620f0144143bfa688e02307db5c6ab4f77ba8c8fa6160df5b8cacd75c1fdd"
+  },
+  "mike": {
+    "display_name": "Mike",
+    "password_hash": "scrypt:32768:8:1$86wDVe9HSLdRaJeP$8140f118e00ffe9dd4e55d64cce9a504f22a44b3e1034491158a67719ce0da68575709e194d05d391ffc10cef999dce4b60c2b6207dbfe0bb1e3d0c4fc63da3d"
+  }
+}
